@@ -1,0 +1,5 @@
+{
+  "name": "Toy Store Auditor AI",
+  "description": "AI-powered video analysis for toy store shelf auditing, identifying missing prices, empty shelves, and floor clutter.",
+  "requestFramePermissions": []
+}
